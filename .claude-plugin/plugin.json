@@ -1,0 +1,1 @@
+{ "name": "econom-haiku", "version": "0.1.1", "description": "Экономия лимитов: простые задачи для YouTube/Instagram (описания, теги, названия, подписи, SEO) уходят на Haiku, сложные остаются на основной модели", "types": "./types/index.d.ts" }

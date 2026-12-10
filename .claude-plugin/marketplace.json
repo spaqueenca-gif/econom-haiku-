@@ -1,0 +1,12 @@
+{
+  "name": "econom-haiku",
+  "owner": { "name": "spaqueenca-gif" },
+  "plugins": [
+    {
+      "name": "econom-haiku",
+      "source": "./",
+      "version": "0.1.1",
+      "description": "Экономия лимитов: простые задачи для YouTube/Instagram уходят на Haiku, сложные остаются на основной модели"
+    }
+  ]
+}
